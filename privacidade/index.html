@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Mapi</title>
+  <meta name="description" content="Política de Privacidade do aplicativo Mapi — mapas georreferenciados 100% offline.">
+  <style>
+    :root {
+      --primary: #1B5E45;
+      --primary-dark: #0A2D22;
+      --accent: #E8590C;
+      --bg: #F7F7F4;
+      --card: #FFFFFF;
+      --ink: #101815;
+      --muted: #4A5A53;
+      --border: #D9E2DD;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(125deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #F2F5F2;
+      padding: 40px 20px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(232, 89, 12, 0.2);
+      border: 1px solid rgba(255, 134, 58, 0.55);
+      color: #FFD2B8;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #D0E3DA;
+    }
+    main {
+      padding: 28px 20px 56px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 36px;
+      box-shadow: 0 4px 20px rgba(16, 24, 21, 0.04);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.22rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-size: 1.03rem;
+      color: var(--ink);
+    }
+    p, li {
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: #EEF3F0;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: var(--primary-dark);
+    }
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    @media (max-width: 600px) {
+      article { padding: 20px 18px 28px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">100% offline • sem coleta de dados</span>
+      <h1>Política de Privacidade — Mapi</h1>
+      <p class="meta">
+        Última atualização: 25 de dezembro de 2026 &middot;
+        Identificador: <code>com.leo3s.mapi</code>
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article>
+        <p>
+          <strong>Desenvolvedor / Responsável:</strong> Leonardo Santana<br>
+          <strong>Contato:</strong> <a href="mailto:souz4leonardo@gmail.com">souz4leonardo@gmail.com</a>
+        </p>
+
+        <h2>1. Visão geral (aplicativo 100% offline)</h2>
+        <p>
+          O <strong>Mapi</strong> é um aplicativo de mapas georreferenciados e trabalho de campo
+          que funciona <strong>100% offline</strong>. Todos os mapas, modelos digitais de elevação (DEM),
+          coordenadas, marcadores, trilhas, medições, cercas virtuais, fotos, notas de áudio e cópias
+          de segurança permanecem exclusivamente no armazenamento local do seu aparelho.
+        </p>
+        <p>
+          O Mapi <strong>não possui criação de conta, não exibe anúncios, não utiliza ferramentas
+          de análise ou telemetria e não envia nenhum dado para servidores próprios ou de terceiros</strong>.
+        </p>
+
+        <h2>2. Dados e permissões utilizados no aparelho</h2>
+
+        <h3>Localização (GPS) e prevenção de suspensão (<code>WAKE_LOCK</code>)</h3>
+        <ul>
+          <li>
+            <strong>Localização precisa e aproximada (<code>ACCESS_FINE_LOCATION</code> /
+            <code>ACCESS_COARSE_LOCATION</code>):</strong> usada apenas quando você abre um mapa ou
+            utiliza recursos de campo, para exibir sua posição no mapa, calcular distância e rumo até
+            marcadores, gravar trilhas, registrar a coordenada de fotos e verificar entrada/saída em
+            cercas virtuais configuradas por você.
+          </li>
+          <li>
+            <strong>Serviço em primeiro plano de localização (<code>FOREGROUND_SERVICE</code> /
+            <code>FOREGROUND_SERVICE_LOCATION</code>) e <code>WAKE_LOCK</code>:</strong>
+            ativados <strong>exclusivamente</strong> quando você toca em <strong>Gravar</strong> para
+            registrar uma trilha, mantendo a gravação contínua enquanto a tela está bloqueada ou o
+            aplicativo está minimizado, acompanhado de uma notificação persistente até que você toque
+            em <strong>Parar</strong>.
+          </li>
+          <li>
+            O aplicativo <strong>não</strong> coleta localização em segundo plano quando não há
+            gravação ativa e não transmite sua localização pela internet.
+          </li>
+        </ul>
+
+        <h3>Notificações (<code>POST_NOTIFICATIONS</code>)</h3>
+        <ul>
+          <li>
+            Usada localmente para exibir a notificação do serviço de gravação de trilha, alertas de
+            entrada/saída de cercas virtuais e avisos locais de importação concluída em segundo plano.
+          </li>
+        </ul>
+
+        <h3>Câmera, fotos, metadados EXIF e arquivos (<code>CAMERA</code>, <code>ACCESS_MEDIA_LOCATION</code>)</h3>
+        <ul>
+          <li>
+            <strong>Câmera e seletor de imagens/arquivos:</strong> utilizados apenas quando você anexa
+            fotos a marcadores, trilhas, cercas ou medições, importa mapas (GeoPDF, GeoTIFF, imagens,
+            MBTiles), camadas (KML, KMZ, GPX, GeoJSON, CSV, DXF) ou restaura um backup <code>.zip</code>.
+          </li>
+          <li>
+            <strong><code>ACCESS_MEDIA_LOCATION</code>:</strong> metadados de localização (EXIF) de fotos
+            selecionadas por você são lidos apenas localmente no aparelho para posicionar marcadores ou
+            fotos no mapa.
+          </li>
+        </ul>
+
+        <h3>Notas de áudio (<code>RECORD_AUDIO</code>)</h3>
+        <ul>
+          <li>
+            Utilizada <strong>exclusivamente</strong> quando você grava uma nota de voz vinculada a
+            um marcador em campo. Os áudios ficam armazenados somente no dispositivo e nunca são
+            enviados a servidores externos.
+          </li>
+        </ul>
+
+        <h3>Bluetooth (<code>BLUETOOTH</code> / <code>BLUETOOTH_CONNECT</code>)</h3>
+        <ul>
+          <li>
+            Utilizada <strong>exclusivamente</strong> quando você pareia e conecta manualmente um
+            receptor GNSS/NMEA externo para receber coordenadas de alta precisão em campo.
+          </li>
+        </ul>
+
+        <h3>Acesso à rede (<code>INTERNET</code>)</h3>
+        <ul>
+          <li>
+            O Mapi funciona 100% offline. A permissão <code>INTERNET</code> é utilizada
+            <strong>exclusivamente</strong> quando você configura e conecta manualmente um cliente
+            NTRIP/RTK para correção diferencial GNSS ou aciona explicitamente um download/link externo.
+            O aplicativo não realiza requisições ocultas, telemetria, analytics nem envio de dados pessoais.
+          </li>
+        </ul>
+
+        <h3>Informações técnicas de diagnóstico</h3>
+        <ul>
+          <li>
+            O menu <em>Ajustes &rarr; Diagnóstico de gravação</em> exibe localmente na tela informações
+            do modelo do aparelho, versão do sistema e contagens da última gravação, apenas para que
+            <strong>você</strong> copie manualmente caso queira compartilhar com suporte por iniciativa própria.
+          </li>
+        </ul>
+
+        <h2>3. Compartilhamento de dados</h2>
+        <p>
+          O Mapi <strong>não</strong> compartilha dados automaticamente com ninguém. Arquivos e
+          informações só saem do aplicativo quando você solicita explicitamente uma exportação ou
+          compartilhamento (por exemplo: relatório PDF, carta topográfica, vista do mapa, GPX, KML, KMZ,
+          GeoJSON, Shapefile, GeoPackage, CSV, XLSX ou arquivo de backup <code>.zip</code>) por meio da
+          folha de compartilhamento do sistema operacional para o destino escolhido por você, ou ao abrir
+          navegação externa via link <code>geo:</code>.
+        </p>
+
+        <h2>4. Retenção e exclusão dos dados</h2>
+        <p>Como todos os dados ficam armazenados somente no seu aparelho:</p>
+        <ul>
+          <li>
+            Você pode excluir marcadores, trilhas, cercas, medições, camadas, fotos, áudios e mapas
+            diretamente dentro do aplicativo.
+          </li>
+          <li>
+            A desinstalação do aplicativo remove o banco de dados e os arquivos internos armazenados
+            no diretório privado do Mapi (cópias de backup que você tenha exportado permanecem
+            onde você as salvou).
+          </li>
+        </ul>
+
+        <h2>5. Crianças e adolescentes</h2>
+        <p>
+          O Mapi não é direcionado a crianças menores de 13 anos e não coleta dados pessoais de
+          nenhum usuário.
+        </p>
+
+        <h2>6. Alterações nesta política</h2>
+        <p>
+          Se futuras versões do aplicativo incluírem recursos online ou mudança no tratamento de
+          dados, esta Política de Privacidade será atualizada antes da publicação da nova versão,
+          indicando a nova data de vigência no topo da página.
+        </p>
+
+        <h2>7. Contato</h2>
+        <p>
+          Para dúvidas sobre privacidade ou suporte técnico, entre em contato pelo e-mail:
+          <a href="mailto:souz4leonardo@gmail.com">souz4leonardo@gmail.com</a>.
+        </p>
+      </article>
+
+      <footer>
+        Mapi &middot; Mapas georreferenciados offline
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
